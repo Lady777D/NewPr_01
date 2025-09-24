@@ -14,3 +14,5 @@ p = perim / 2
 area = sqrt(p * (p - a) * (p - b) * (p - c))
 
 print(f'площадь равна {area} периметр равен {perim}')
+
+
